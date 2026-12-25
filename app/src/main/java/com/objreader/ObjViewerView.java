@@ -153,7 +153,7 @@ final class ObjViewerView extends View {
                 lastDistance = distance;
             } else {
                 yaw -= (event.getX() - lastX) * .009f;
-                pitch = clamp(pitch - (event.getY() - lastY) * .009f, -1.35f, 1.35f);
+                pitch = clamp(pitch + (event.getY() - lastY) * .009f, -1.35f, 1.35f);
             }
             lastX = event.getX();
             lastY = event.getY();
